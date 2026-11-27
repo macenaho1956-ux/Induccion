@@ -1,0 +1,57 @@
+[
+  {
+    "roomCode": "SENA-2026",
+    "fichaNumber": "2994510",
+    "programName": "Análisis y Desarrollo de Software",
+    "instructorName": "Instructor SENA",
+    "archived": false,
+    "activePromptId": "live-1",
+    "activePrompt": {
+      "id": "live-1",
+      "kind": "dilemma",
+      "axis": "identidad",
+      "axisLabel": "Identidad SENA",
+      "title": "Sensibilización 1 · Sentido de Pertenencia",
+      "question": "Cuando decimos que el SENA forma integralmente en \"Aprender a Aprender, Hacer y Ser\", ¿qué refleja mejor el \"Aprender a Ser\" en el ambiente?",
+      "normativeRef": "Principios de Formación Profesional Integral",
+      "options": [
+        {
+          "id": "a",
+          "text": "Memorizar artículos sin aplicarlos en el taller."
+        },
+        {
+          "id": "b",
+          "text": "Actuar con ética, respeto, trabajo en equipo y cuidado de los recursos comunes."
+        },
+        {
+          "id": "c",
+          "text": "Competir individualmente ocultando información a los compañeros."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "El \"Ser\" se evidencia en la ética cotidiana, el respeto por el otro, el porte digno de la identidad SENA y la responsabilidad social."
+    },
+    "revealAnswer": false,
+    "createdAt": 1795630918316,
+    "media": {
+      "himno": {
+        "slot": "himno",
+        "title": "Himno Oficial del SENA",
+        "sourceType": "url",
+        "url": "https://www.youtube-nocookie.com/embed/ZejiOSVZMyI",
+        "updatedAt": 1795636109628
+      },
+      "presentacion": {
+        "slot": "presentacion",
+        "title": "Presentación Institucional SENA",
+        "sourceType": "none",
+        "url": "",
+        "updatedAt": 1795630918316
+      }
+    },
+    "registry": [],
+    "participants": [],
+    "responses": [],
+    "evaluations": []
+  }
+]

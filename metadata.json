@@ -1,0 +1,8 @@
+{
+  "name": "Remix SENA Inducción Viva",
+  "description": "Plataforma interactiva para la apropiación del Reglamento del Aprendiz, la Identidad SENA y la evaluación y sensibilización en tiempo real durante la inducción.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
